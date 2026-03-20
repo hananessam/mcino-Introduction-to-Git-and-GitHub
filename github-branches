@@ -1,0 +1,4 @@
+git branch -vv
+bug-fix-revert 6b73ff1 Revert "Update copyright year in README.md to 2023"
+  bug-fix-typo   fa59aa4 [origin/bug-fix-typo] Update copyright year in README.md to 2023
+* main           a5bdd6c [origin/main] Add bug-fix-revert script to retrieve clone URL from pull request
